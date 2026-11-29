@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pocket",
+	"name": "Pocket",
+	"author": "frostyard",
+	"kind": "go",
+	"group": "agents",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://github.com/frostyard/pocket",
+	"repo": "frostyard/pocket",
+	"summary": {
+		"en": "Desktop client for Pi Pocket agent servers: inbox, sessions, PR merging.",
+		"zh-CN": "Pi Pocket 智能体服务器桌面客户端，含收件箱与会话",
+		"zh-TW": "Pi Pocket 代理伺服器桌面用戶端，含收件匣與工作階段",
+		"ja": "Pi Pocket のエージェントサーバー用デスクトップクライアント。",
+		"ko": "Pi Pocket 에이전트 서버용 데스크톱 클라이언트. 세션과 PR 병합 지원."
+	},
+	"description": {
+		"en": "A desktop client for Pi Pocket servers that run a team of agents. An inbox gathers permission calls, questions and PRs ready to approve and merge, beside live sessions, the team board, the wiki and server terminals. Written in Go with NSGo as the desktop client only; Pi Pocket itself is a separate project. Pre-release, built from source.",
+		"zh-CN": "Pi Pocket 智能体服务器的桌面客户端。收件箱汇集权限请求、提问和待批准合并的 PR，另有实时会话、团队看板、wiki 和服务器终端。用 NSGo 以 Go 编写的只是桌面客户端，Pi Pocket 服务器是另一个项目。尚未发布，需从源码构建。",
+		"zh-TW": "Pi Pocket 代理伺服器的桌面用戶端。收件匣集中權限請求、提問和等待核准合併的 PR，另有即時工作階段、團隊看板、wiki 與伺服器終端機。以 NSGo 用 Go 撰寫的只有桌面用戶端，Pi Pocket 伺服器是另一個專案。尚未發布，需從原始碼建置。",
+		"ja": "エージェントのチームを動かす Pi Pocket サーバー向けのデスクトップクライアントです。許可の要求や質問、承認とマージを待つ PR を受信箱にまとめ、ライブのセッション、チームのボード、wiki、サーバーのターミナルも同じウィンドウで扱えます。NSGo を使って Go で書かれたのはデスクトップクライアントのみで、Pi Pocket 本体は別のプロジェクトです。リリース前のため、ソースからビルドします。",
+		"ko": "에이전트 팀을 운영하는 Pi Pocket 서버용 데스크톱 클라이언트입니다. 권한 요청, 질문, 승인과 병합을 기다리는 PR을 받은 편지함에 모으고, 실시간 세션, 팀 보드, 위키, 서버 터미널도 한 창에서 다룹니다. NSGo로 Go에서 작성한 것은 데스크톱 클라이언트뿐이며 Pi Pocket 서버는 별도 프로젝트입니다. 아직 릴리스 전이라 소스에서 빌드해야 합니다."
+	},
+	"icon": {
+		"file": "pocket.webp"
+	},
+	"screenshot": "pocket.webp",
+	"added": "2026-11-29T02:29:38Z"
+}

@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pica",
+	"name": "Pica",
+	"author": "jiaz",
+	"kind": "go",
+	"group": "media",
+	"platforms": [
+		"mac",
+		"win",
+		"linux"
+	],
+	"url": "https://github.com/jiaz/pica",
+	"repo": "jiaz/pica",
+	"summary": {
+		"en": "Fast photo viewer with folder browsing, EXIF info and camera RAW previews.",
+		"zh-CN": "照片查看器，支持文件夹浏览、EXIF 信息和 RAW 预览",
+		"zh-TW": "相片檢視器，支援資料夾瀏覽、EXIF 資訊與 RAW 預覽",
+		"ja": "高速な写真ビューアー。フォルダー閲覧、EXIF 情報、RAW プレビューに対応。",
+		"ko": "빠른 사진 뷰어. 폴더 탐색, EXIF 정보, 카메라 RAW 미리보기 지원."
+	},
+	"description": {
+		"en": "A photo viewer that opens pictures from the Finder and steps through a folder with the arrow keys, with a folders sidebar, filmstrip, grid, sharp zoom, an EXIF info panel and camera RAW previews. It shows photos and never edits them. Written in Go with NSGo for macOS; Windows and Linux builds compile but are not yet tested or complete.",
+		"zh-CN": "照片查看器，可从访达打开图片，用方向键浏览文件夹，提供文件夹侧栏、胶片条、网格视图、缩放、EXIF 信息面板和相机 RAW 预览。只看图，不修改照片。用 NSGo 以 Go 编写，面向 macOS；Windows 和 Linux 版尚未测试，功能也不完整。",
+		"zh-TW": "相片檢視器，可從 Finder 直接開啟圖片，用方向鍵瀏覽整個資料夾，提供資料夾側欄、底片條、格狀檢視、縮放、EXIF 資訊面板與相機 RAW 預覽。只負責看圖，不會修改相片。以 NSGo 用 Go 撰寫，支援 macOS；Windows 與 Linux 版尚未測試，功能也還不完整。",
+		"ja": "Finder から写真を開き、矢印キーでフォルダー内を順に表示できる写真ビューアーです。フォルダーのサイドバー、フィルムストリップ、グリッド、ズーム、EXIF 情報パネル、カメラ RAW のプレビューを備え、写真を表示するだけで編集はしません。NSGo を使って Go で書かれた macOS 向けアプリで、Windows 版と Linux 版はビルドできるものの、まだ未テストで機能も揃っていません。",
+		"ko": "Finder에서 사진을 바로 열고 화살표 키로 폴더 안을 넘겨 보는 사진 뷰어입니다. 폴더 사이드바, 필름스트립, 그리드, 확대, EXIF 정보 패널, 카메라 RAW 미리보기를 갖췄고 편집 기능은 없습니다. NSGo로 Go에서 작성한 macOS용 앱이며, Windows와 Linux 빌드는 아직 테스트되지 않았고 기능도 완전하지 않습니다."
+	},
+	"icon": {
+		"file": "pica.webp"
+	},
+	"screenshot": "pica.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-11-29T02:29:38Z"
+}

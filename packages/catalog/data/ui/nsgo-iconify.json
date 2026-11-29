@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "nsgo-iconify",
+	"name": "nsgo-iconify",
+	"author": "ayangweb",
+	"tag": "theme",
+	"surface": "both",
+	"summary": {
+		"en": "一个专为 NSGo 打造的图标库，整合 Iconify 丰富的图标资源，支持按需引入与 Tree Shaking，帮助开发者轻松使用各类图标。"
+	},
+	"repo": "ayangweb/nsgo-iconify",
+	"url": "https://github.com/ayangweb/nsgo-iconify",
+	"added": "2026-11-29T15:50:35Z"
+}

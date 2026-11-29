@@ -3,12 +3,17 @@
 	"slug": "nsgo-iconify",
 	"name": "nsgo-iconify",
 	"author": "ayangweb",
-	"tag": "theme",
+	"tag": "icons",
 	"surface": "both",
 	"summary": {
-		"en": "一个专为 NSGo 打造的图标库，整合 Iconify 丰富的图标资源，支持按需引入与 Tree Shaking，帮助开发者轻松使用各类图标。"
+		"en": "Offline Iconify icons for NSGo: 259 Go modules, one per collection, whose accessors return SVGs for core.Icon, plus a generator that can also write standalone SVG files for TSX apps.",
+		"zh-CN": "离线的 Iconify 图标库，供 NSGo 使用：259 个按图标集划分的 Go 模块，访问函数直接返回供 core.Icon 使用的 SVG，并附带也能为 TSX 应用生成独立 SVG 文件的生成器。",
+		"zh-TW": "離線的 Iconify 圖示庫，供 NSGo 使用：259 個依圖示集劃分的 Go 模組，存取函式直接回傳供 core.Icon 使用的 SVG，並附有也能為 TSX 應用程式產生獨立 SVG 檔的產生器。",
+		"ja": "NSGo 向けのオフライン Iconify アイコンライブラリ。コレクションごとの Go モジュール 259 個を収録し、アクセサは core.Icon で使える SVG を返します。TSX アプリ用の SVG ファイルも書き出せるジェネレーター付き。",
+		"ko": "NSGo용 오프라인 Iconify 아이콘 라이브러리. 컬렉션별 Go 모듈 259개의 접근자가 core.Icon에 쓸 SVG를 반환하며, TSX 앱용 SVG 파일도 만드는 생성기가 있습니다."
 	},
 	"repo": "ayangweb/nsgo-iconify",
 	"url": "https://github.com/ayangweb/nsgo-iconify",
+	"screenshot": "nsgo-iconify.webp",
 	"added": "2026-11-29T15:50:35Z"
 }

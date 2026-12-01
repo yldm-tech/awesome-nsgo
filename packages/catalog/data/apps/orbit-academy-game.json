@@ -1,0 +1,38 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "orbit-academy-game",
+	"name": "星环学院 Orbit Academy",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"win",
+		"linux",
+		"android",
+		"web"
+	],
+	"url": "https://github.com/nsgo-dev/orbit-academy-game",
+	"repo": "nsgo-dev/orbit-academy-game",
+	"summary": {
+		"en": "Top-down survival game: orbiting weapons fend off monster swarms.",
+		"zh-CN": "俯视角生存游戏，环绕的武器自动迎战怪物群",
+		"zh-TW": "俯視角生存遊戲，環繞的武器自動迎戰怪物群",
+		"ja": "周回する武器で魔物の群れと戦う見下ろし型サバイバルゲーム",
+		"ko": "주위를 도는 무기로 몬스터 무리와 싸우는 탑다운 생존 게임"
+	},
+	"description": {
+		"en": "A top-down 2D survival game on an endless map: weapons orbit an academy mage and fight on their own as monster swarms close in, AI students roam the same map, and pickups grow the arsenal. Plays with keyboard, controller, touch or mouse; the interface is in Chinese. Written in Go with NSGo for Windows, Linux, Android and the web.",
+		"zh-CN": "一款无尽地图上的俯视角 2D 生存游戏：武器环绕学院法师自动作战，怪物成群涌来，AI 学生在同一地图上游荡，拾取道具可扩充武器。支持键盘、手柄、触控和鼠标，界面为中文。用 NSGo 以 Go 编写，面向 Windows、Linux、Android 和网页。",
+		"zh-TW": "一款無盡地圖上的俯視角 2D 生存遊戲：武器環繞學院法師自動作戰，怪物成群湧來，AI 學生在同一張地圖上遊走，撿拾道具可擴充武器。支援鍵盤、手把、觸控和滑鼠，介面為中文。以 NSGo 用 Go 撰寫，支援 Windows、Linux、Android 和網頁。",
+		"ja": "果てのないマップで戦う見下ろし型の2Dサバイバルゲームです。学院の魔法使いの周りを武器が回って自動で戦い、魔物の群れを迎え撃ちます。AI の学生も同じマップを歩き回り、アイテムを拾うと武器が増えます。キーボード、コントローラー、タッチ、マウスで操作でき、画面は中国語です。NSGo を使って Go で書かれ、Windows、Linux、Android、Web 向けにビルドされます。",
+		"ko": "끝없는 맵의 탑다운 2D 생존 게임입니다. 학원 마법사 주위를 무기가 돌며 몰려오는 몬스터 무리와 자동으로 싸우고, AI 학생들도 같은 맵을 돌아다니며, 아이템을 주우면 무기가 늘어납니다. 키보드, 컨트롤러, 터치, 마우스로 조작하며 화면은 중국어입니다. NSGo로 Go에서 작성했으며 Windows, Linux, Android, 웹용으로 빌드됩니다."
+	},
+	"icon": {
+		"file": "orbit-academy-game.webp"
+	},
+	"screenshot": "orbit-academy-game.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-12-01T02:37:44Z"
+}

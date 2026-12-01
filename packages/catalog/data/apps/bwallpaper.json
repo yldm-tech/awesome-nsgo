@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "bwallpaper",
+	"name": "bWallpaper",
+	"author": "znbang",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/znbang/bwallpaper",
+	"repo": "znbang/bwallpaper",
+	"summary": {
+		"en": "Windows tray app that browses and applies daily wallpapers by region.",
+		"zh-CN": "Windows 托盘应用，按地区浏览并设置每日壁纸",
+		"zh-TW": "Windows 系統匣應用程式，依地區瀏覽並套用每日桌布",
+		"ja": "地域別の日替わり壁紙を閲覧・設定できる Windows トレイアプリ。",
+		"ko": "지역별 일일 배경화면을 보고 적용하는 Windows 트레이 앱"
+	},
+	"description": {
+		"en": "A system tray app that previews up to eight recent daily wallpapers and sets one as the desktop background in one click, in UHD with a fallback to FHD. It switches between six regional markets, checks for new ones periodically and can start at login. Written in Go with NSGo for Windows x64; install with Scoop or from a zip.",
+		"zh-CN": "常驻系统托盘的每日壁纸应用，可预览最近最多 8 张壁纸并一键设为桌面背景，支持 UHD 并自动回退到 FHD。可在六个地区市场间切换，定期检查更新，支持开机启动。用 NSGo 以 Go 编写，面向 Windows x64，可通过 Scoop 或 zip 包安装。",
+		"zh-TW": "常駐系統匣的每日桌布應用程式，可預覽最近最多 8 張桌布並一鍵設為桌面背景，支援 UHD 並自動退回 FHD。可在六個地區市場間切換，定期檢查更新，支援登入時啟動。以 NSGo 用 Go 撰寫，支援 Windows x64，可透過 Scoop 或 zip 檔安裝。",
+		"ja": "システムトレイに常駐する日替わり壁紙アプリです。最近の壁紙を最大8枚プレビューし、ワンクリックでデスクトップの背景に設定できます。UHD に対応し、使えないときは FHD に切り替わります。6つの地域マーケットを切り替えられ、新しい壁紙を定期的に確認し、ログイン時に起動することもできます。NSGo を使って Go で書かれ、Windows x64 向けに Scoop または zip で配布されています。",
+		"ko": "시스템 트레이에 상주하는 일일 배경화면 앱입니다. 최근 배경화면을 최대 8장까지 미리 보고 클릭 한 번으로 바탕화면에 적용하며, UHD를 지원하고 안 되면 FHD로 바꿉니다. 여섯 개 지역 마켓을 오가며 새 배경화면을 주기적으로 확인하고, 로그인 시 자동 실행도 됩니다. NSGo로 Go에서 작성했으며 Windows x64용으로 Scoop이나 zip으로 설치합니다."
+	},
+	"icon": {
+		"file": "bwallpaper.webp"
+	},
+	"screenshot": "bwallpaper.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-12-01T02:37:44Z"
+}

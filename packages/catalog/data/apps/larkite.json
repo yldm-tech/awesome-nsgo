@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "larkite",
+	"name": "Larkite",
+	"author": "owocc",
+	"kind": "go",
+	"group": "chat",
+	"platforms": [
+		"mac",
+		"win",
+		"android"
+	],
+	"url": "https://github.com/owocc/Larkite",
+	"repo": "owocc/Larkite",
+	"summary": {
+		"en": "Feishu / Lark chat client with OAuth login, rich messages and theming.",
+		"zh-CN": "飞书 / Lark 聊天客户端，支持多账号、富消息与主题",
+		"zh-TW": "飛書 / Lark 聊天用戶端，支援多帳號、富訊息與主題",
+		"ja": "飛書 / Lark 用チャットクライアント。リッチメッセージ対応。",
+		"ko": "Feishu / Lark 채팅 클라이언트. 다중 계정, 리치 메시지, 테마 지원"
+	},
+	"description": {
+		"en": "A chat client for Feishu and Lark. Sign in with OAuth, with a self-built app's App ID and App Secret, or with an existing access token, across several accounts; messages show text, cards, replies, images, video and files, cached locally in SQLite. Themes can import Telegram theme files. Written in Go with NSGo.",
+		"zh-CN": "飞书 / Lark 聊天客户端。支持 OAuth 授权、自建应用凭证或现有 Token 登录及多账号；可显示文本、卡片、图片、视频和文件，并用 SQLite 本地缓存。可导入 Telegram 主题。用 NSGo 以 Go 编写。",
+		"zh-TW": "飛書 / Lark 聊天用戶端。支援 OAuth 授權、自建應用憑證或現有 Token 登入及多帳號；可顯示文字、卡片、圖片、影片和檔案，並以 SQLite 本機快取。可匯入 Telegram 主題。以 NSGo 用 Go 撰寫。",
+		"ja": "飛書と Lark 用のチャットクライアントです。OAuth、自社開発アプリの App ID と App Secret、既存のアクセストークンのいずれかでログインでき、複数アカウントを扱えます。テキスト、カード、返信、画像、動画、ファイルを表示し、SQLite にローカルキャッシュします。Telegram のテーマファイルも読み込めます。NSGo を使って Go で書かれています。",
+		"ko": "Feishu와 Lark용 채팅 클라이언트입니다. OAuth, 자체 개발 앱의 App ID와 App Secret, 기존 액세스 토큰 중 하나로 로그인하며 여러 계정을 쓸 수 있습니다. 텍스트, 카드, 답장, 이미지, 동영상, 파일을 표시하고 SQLite에 로컬로 캐시합니다. Telegram 테마 파일도 가져올 수 있습니다. NSGo로 Go에서 작성했습니다."
+	},
+	"icon": {
+		"file": "larkite.webp"
+	},
+	"screenshot": "larkite.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-12-01T02:37:44Z"
+}

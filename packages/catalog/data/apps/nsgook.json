@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nsgook",
+	"name": "NSGook",
+	"author": "moonheart",
+	"kind": "go",
+	"group": "system",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/moonheart/nsgook",
+	"repo": "moonheart/nsgook",
+	"summary": {
+		"en": "A QuickLook rewrite for Windows: press Space on a file to preview it.",
+		"zh-CN": "Windows 版 QuickLook，按空格预览文件",
+		"zh-TW": "Windows 版 QuickLook，按空白鍵預覽檔案",
+		"ja": "Windows向けQuickLook。スペースでファイルをプレビュー",
+		"ko": "Windows용 QuickLook 재작성판. 스페이스로 파일을 바로 미리보기"
+	},
+	"description": {
+		"en": "A pure-Go rewrite of QuickLook for Windows: select a file in File Explorer, on the desktop, in Everything or in an Open/Save dialog and tap Space to preview it. Its 26 built-in viewers cover images, Markdown, PDF, Office documents, audio and video, archives, fonts, code and binaries. Written in Go with NSGo for Windows only.",
+		"zh-CN": "用纯 Go 重写的 Windows 版 QuickLook：在资源管理器中选中文件，按空格即可预览。内置 26 个查看器，支持图片、文档、PDF、音视频、压缩包和代码等。用 NSGo 以 Go 编写，仅面向 Windows。",
+		"zh-TW": "以純 Go 重寫的 Windows 版 QuickLook：在檔案總管中選取檔案，按空白鍵即可預覽。內建 26 個檢視器，支援圖片、文件、PDF、影音、壓縮檔和程式碼等。以 NSGo 用 Go 撰寫，僅支援 Windows。",
+		"ja": "QuickLook を純粋な Go で書き直した Windows 版です。エクスプローラーやデスクトップ、Everything、ファイルを開く／保存ダイアログでファイルを選び、スペースを押すとプレビューが開きます。26個の内蔵ビューアーで、画像、Markdown、PDF、Office 文書、音声と動画、アーカイブ、フォント、コードなどに対応します。NSGo を使って Go で書かれ、Windows 専用です。",
+		"ko": "QuickLook을 순수 Go로 다시 작성한 Windows용 앱입니다. 파일 탐색기, 바탕 화면, Everything, 열기/저장 대화 상자에서 파일을 선택하고 스페이스를 누르면 미리보기가 열립니다. 내장 뷰어 26개로 이미지, Markdown, PDF, Office 문서, 오디오와 비디오, 압축 파일, 글꼴, 코드 등을 볼 수 있습니다. NSGo로 Go에서 작성했으며 Windows 전용입니다."
+	},
+	"icon": {
+		"file": "nsgook.webp"
+	},
+	"screenshot": "nsgook.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-12-01T02:37:44Z"
+}

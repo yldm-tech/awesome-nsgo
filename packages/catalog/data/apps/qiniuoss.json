@@ -33,8 +33,5 @@
 		"file": "qiniuoss.webp"
 	},
 	"screenshot": "qiniuoss.webp",
-	"provisional": [
-		"screenshot"
-	],
 	"added": "2026-11-28T02:28:24Z"
 }

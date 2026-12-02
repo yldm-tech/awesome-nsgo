@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { repoIcons, repoLikelyScreenshots, repoShotSources, shotProblem, stagedShot, stagedShotOf, addedFiles, appNameFrom, knownFiles, cleanPlatforms, cleanTags, formDefaults, homepageOf, hasAllLanguages, markProvisional, iconCut, iconOf, appKindOf, isArtwork, isBanner, isTall, isSquarish, lengthCaps, overCaps, joinRepoPath, pickNsgoConfig, platformsFromConfig, readmeImages, repoOfEntry, repoScreenshots, resolveImage, schemaEnum, platformsAtDefault, setCategory, setGroup, setPlatforms, sniffImage, submittedScreenshot } from './source.ts';
+import { bannerShotProblem, isCollagePanel, isExcludedFromBanner, isNearSquareWindow, readmeBannerUrls, repoIcons, repoLikelyScreenshots, repoShotSources, shotProblem, stagedShot, stagedShotOf, addedFiles, appNameFrom, knownFiles, cleanPlatforms, cleanTags, formDefaults, homepageOf, hasAllLanguages, markProvisional, iconCut, iconOf, appKindOf, isArtwork, isBanner, isTall, isSquarish, lengthCaps, overCaps, joinRepoPath, pickNsgoConfig, platformsFromConfig, readmeImages, repoOfEntry, repoScreenshots, resolveImage, schemaEnum, platformsAtDefault, setCategory, setGroup, setPlatforms, sniffImage, submittedScreenshot } from './source.ts';
 
 describe('app names', () => {
 	it('takes nsgo.yaml’s spelling of the same name only', () => {
@@ -217,8 +217,8 @@ describe('repository screenshots', () => {
 	});
 
 	it('finds likely screenshots outside specially named folders without taking branding assets', () => {
-		const paths = ['docs/ui-baselines/windows/dashboard-empty.png', 'docs/design-mockup/pages.png', 'assets/demo-tools.png', 'website/public/main.webp', 'docs/demo.gif', 'assets/icon-preview.png', 'assets/banner-demo.jpg', 'assets/backdrop.jpg', 'frontend/public/wails.png', 'dist/screenshots/app.png', 'node_modules/x/docs/overview.png'];
-		expect(repoLikelyScreenshots(paths)).toEqual(['docs/ui-baselines/windows/dashboard-empty.png', 'website/public/main.webp', 'assets/demo-tools.png', 'docs/demo.gif', 'docs/design-mockup/pages.png']);
+		const paths = ['docs/ui-baselines/windows/dashboard-empty.png', 'docs/design-mockup/pages.png', 'assets/demo-tools.png', 'website/public/main.webp', 'docs/demo.gif', 'docs/assets/screenshot.avif', 'assets/icon-preview.png', 'assets/banner-demo.jpg', 'assets/backdrop.jpg', 'frontend/public/wails.png', 'dist/screenshots/app.png', 'node_modules/x/docs/overview.png'];
+		expect(repoLikelyScreenshots(paths)).toEqual(['docs/assets/screenshot.avif', 'docs/ui-baselines/windows/dashboard-empty.png', 'website/public/main.webp', 'assets/demo-tools.png', 'docs/demo.gif', 'docs/design-mockup/pages.png']);
 	});
 });
 
@@ -258,6 +258,9 @@ describe('README images', () => {
 
 	it('downloads repository images raw, and skips badges and SVGs', () => {
 		expect(resolveImage('docs/screenshot.png', 'legibet/myskills', 'main', 'README.md')).toBe('https://raw.githubusercontent.com/legibet/myskills/main/docs/screenshot.png');
+		expect(resolveImage('assets/full%20screen%20art.png', 'EchoMusicApp/Desktop', 'main', 'README.md')).toBe('https://raw.githubusercontent.com/EchoMusicApp/Desktop/main/assets/full%20screen%20art.png');
+		expect(resolveImage('docs/two words.png', 'a/b', 'main', 'README.md')).toBe('https://raw.githubusercontent.com/a/b/main/docs/two%20words.png');
+		expect(resolveImage('docs/100%real.png', 'a/b', 'main', 'README.md')).toBe('https://raw.githubusercontent.com/a/b/main/docs/100%25real.png');
 		expect(resolveImage('../shot.png', 'a/b', 'dev', 'docs/README.md')).toBe('https://raw.githubusercontent.com/a/b/dev/shot.png');
 		expect(resolveImage('/shot.png?raw=true', 'a/b', 'main', 'docs/README.md')).toBe('https://raw.githubusercontent.com/a/b/main/shot.png');
 		expect(resolveImage('https://github.com/a/b/blob/main/docs/s.png', 'a/b', 'main', 'README.md')).toBe('https://raw.githubusercontent.com/a/b/main/docs/s.png');
@@ -274,6 +277,8 @@ describe('README images', () => {
 		expect(sniffImage(new Uint8Array([0xff, 0xd8, 0xff, 0xe0]))).toBe('jpeg');
 		expect(sniffImage(new Uint8Array([0x52, 0x49, 0x46, 0x46, 0, 0, 0, 0, 0x57, 0x45, 0x42, 0x50]))).toBe('webp');
 		expect(sniffImage(new TextEncoder().encode('GIF89a'))).toBe('gif');
+		expect(sniffImage(new Uint8Array([0, 0, 0, 0x20, 0x66, 0x74, 0x79, 0x70, 0x61, 0x76, 0x69, 0x66, 0, 0, 0, 0]))).toBe('avif');
+		expect(sniffImage(new Uint8Array([0, 0, 0, 0x1c, 0x66, 0x74, 0x79, 0x70, 0x6d, 0x69, 0x66, 0x31, 0, 0, 0, 0, 0x6d, 0x69, 0x66, 0x31, 0x61, 0x76, 0x69, 0x66]))).toBe('avif');
 		expect(sniffImage(new TextEncoder().encode('<svg xmlns="http://www.w3.org/2000/svg"/>'))).toBeUndefined();
 	});
 });
@@ -378,6 +383,33 @@ describe('screenshots as the form, its Worker and the workflow judge them', () =
 		expect(shotProblem(390, 844)).toBe('narrow');
 		expect(shotProblem(800, 4000)).toBe('tall');
 		expect(shotProblem(1500, 400)).toBe('banner');
+	});
+
+	it('recognizes compact windows, collage panels and README banner fallbacks', () => {
+		expect(isNearSquareWindow(2224, 1954)).toBe(true);
+		expect(isNearSquareWindow(1024, 1024)).toBe(false);
+		expect(isNearSquareWindow(500, 400)).toBe(false);
+		expect(isCollagePanel(712, 906)).toBe(true);
+		expect(isCollagePanel(712, 756, false)).toBe(false);
+		expect(isCollagePanel(712, 756, true)).toBe(true);
+		expect(isCollagePanel(1024, 1024, true)).toBe(false);
+		expect(isCollagePanel(480, 320)).toBe(true);
+		expect(bannerShotProblem(2560, 880)).toBeUndefined();
+		expect(bannerShotProblem(2172, 724)).toBeUndefined();
+		expect(bannerShotProblem(2400, 400)).toBe('banner');
+		expect(bannerShotProblem(1024, 1024)).toBe('square');
+		expect(bannerShotProblem(800, 1200)).toBe('tall');
+		expect(isExcludedFromBanner('https://raw.githubusercontent.com/owocc/Larkite/main/images/banner.png')).toBe(false);
+		expect(isExcludedFromBanner('https://raw.githubusercontent.com/o/a/main/assets/hero.png')).toBe(false);
+		expect(isExcludedFromBanner('https://raw.githubusercontent.com/o/a/main/assets/logo.png')).toBe(true);
+		expect(isExcludedFromBanner('https://raw.githubusercontent.com/o/a/main/assets/qq-group.png')).toBe(true);
+		expect(
+			readmeBannerUrls({
+				repo: 'owocc/Larkite',
+				branch: 'main',
+				readme: { path: 'README.md', text: '![](assets/Icon.png)\n![](images/banner.png)\n![](assets/wechat-qr.png)' },
+			}),
+		).toEqual(['https://raw.githubusercontent.com/owocc/Larkite/main/images/banner.png']);
 	});
 
 	it('puts an uploaded image under submissions/, named after the entry', () => {

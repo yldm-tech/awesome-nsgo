@@ -5,12 +5,20 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { type Downloaded, writeIcon, writeShot, writeShotCollage, writeTextCard } from './image.ts';
+import { type Downloaded, writeBannerShot, writeIcon, writeShot, writeShotCollage, writeShotResult, writeTextCard } from './image.ts';
 import { sniffImage } from './source.ts';
 
 const run = promisify(execFile);
 const pixel: Downloaded = {
 	bytes: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=', 'base64'),
+	format: 'png',
+};
+const avifShot: Downloaded = {
+	bytes: Buffer.from('AAAAHGZ0eXBhdmlmAAAAAG1pZjFhdmlmbWlhZgAAANZtZXRhAAAAAAAAACFoZGxyAAAAAAAAAABwaWN0AAAAAAAAAAAAAAAAAAAAACJpbG9jAAAAAERAAAEAAQAAAAAA+gABAAAAAAAAAFsAAAAjaWluZgAAAAAAAQAAABVpbmZlAgAAAAABAABhdjAxAAAAAA5waXRtAAAAAAABAAAAVmlwcnAAAAA4aXBjbwAAAAxhdjFDgURsAAAAABRpc3BlAAAAAAAAA4QAAAJYAAAAEHBpeGkAAAAAAwwMDAAAABZpcG1hAAAAAAAAAAEAAQOBAgMAAABjbWRhdBIACgpZJng5Xa0BDQbhMksSUeHhiGJpppmgBQDPzAxgvggNxmflB9D8d7m3RdPN/S7kZOtbCqPN6h8vNlbN09vtyca3J11MKxxlMH5AUwYBKFXNPNoGTXbiNTI=', 'base64'),
+	format: 'avif',
+};
+const wideBanner: Downloaded = {
+	bytes: Buffer.from('iVBORw0KGgoAAAANSUhEUgAABwgAAAJYAQMAAABM6yCVAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAADUExURRQUFxEoZOQAAAAHdElNRQfqDAEXOx+ulE8YAAAAJXRFWHRkYXRlOmNyZWF0ZQAyMDI2LTEyLTAxVDIzOjU5OjMxKzAwOjAwOMiz6AAAACV0RVh0ZGF0ZTptb2RpZnkAMjAyNi0xMi0wMVQyMzo1OTozMSswMDowMEmVC1QAAAAodEVYdGRhdGU6dGltZXN0YW1wADIwMjYtMTItMDFUMjM6NTk6MzErMDA6MDAegCqLAAAAmklEQVR42u3BMQEAAADCoPVPbQ0PoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeDQRzgABauH5ygAAAABJRU5ErkJggg==', 'base64'),
 	format: 'png',
 };
 
@@ -80,5 +88,20 @@ describe('generated catalog images', () => {
 		expect(await writeShot(await blank(800, 4000), page)).toBe('tall');
 		expect(existsSync(page)).toBe(false);
 		expect(await writeShot(await blank(1024, 1024), page)).toBe('square');
+	});
+
+	it('decodes AVIF screenshots into WebP', async () => {
+		expect(sniffImage(avifShot.bytes)).toBe('avif');
+		const out = join(dir, 'shots', 'avif.webp');
+		expect(await writeShotResult(avifShot, out)).toEqual({ ok: true, width: 900, height: 600 });
+		expect(sniffImage(await readFile(out))).toBe('webp');
+		expect(await dimensions(out)).toBe('900 600');
+	});
+
+	it('frames wide README banners into 1200×750 WebP covers', async () => {
+		const out = join(dir, 'shots', 'banner.webp');
+		expect(await writeBannerShot(wideBanner, out)).toBe('ok');
+		expect(sniffImage(await readFile(out))).toBe('webp');
+		expect(await dimensions(out)).toBe('1200 750');
 	});
 });

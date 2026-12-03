@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pdf-workbench",
+	"name": "PDF Workbench",
+	"author": "hanxi",
+	"kind": "go",
+	"group": "notes",
+	"platforms": ["win", "linux", "android", "web"],
+	"url": "https://hanxi.cc/pdf-workbench/",
+	"repo": "hanxi/pdf-workbench",
+	"summary": {
+		"en": "An open-source, self-hostable PDF toolkit that processes files on your device.",
+		"zh-CN": "开源、可自部署的 PDF 工具集，所有文件均在本机处理。",
+		"zh-TW": "可自行架設的開源 PDF 工具集，所有檔案都在裝置上處理。",
+		"ja": "ファイルを端末上で処理する、セルフホスト可能なオープンソースの PDF ツール集。",
+		"ko": "파일을 기기에서 처리하는 셀프 호스팅 가능한 오픈 소스 PDF 도구 모음."
+	},
+	"description": {
+		"en": "Merge, split, reorder and compress PDFs, convert documents and images, and make scans searchable with OCR. Built with Go and NSGo, it runs in the browser via WebAssembly and as a native app. The web version can reopen offline after its assets are cached.",
+		"zh-CN": "支持合并、拆分、重排和压缩 PDF，转换文档与图片，并通过 OCR 让扫描件可搜索。应用使用 Go 和 NSGo 构建，提供基于 WebAssembly 的浏览器版和原生客户端。Web 版缓存好应用资源后可离线重新打开。",
+		"zh-TW": "可合併、分割、重新排列及壓縮 PDF，轉換文件與圖片，並透過 OCR 讓掃描文件可以搜尋。應用程式以 Go 和 NSGo 打造，提供基於 WebAssembly 的網頁版及原生應用程式。網頁版的資源快取完成後，即可離線重新開啟。",
+		"ja": "PDF の結合、分割、ページの並べ替え、圧縮のほか、文書や画像の変換、OCR によるスキャン文書の検索にも対応します。Go と NSGo で作られており、WebAssembly を使ったブラウザー版とネイティブアプリがあります。ブラウザー版は必要なリソースをキャッシュすると、オフラインで開き直せます。",
+		"ko": "PDF를 병합·분할·압축하고 페이지 순서를 바꿀 수 있습니다. 문서와 이미지를 변환하고 OCR로 스캔 문서를 검색할 수 있게 만듭니다. Go와 NSGo로 개발되었으며 WebAssembly 기반 웹 버전과 네이티브 앱을 제공합니다. 웹 버전은 리소스를 캐시한 후 오프라인에서도 다시 열 수 있습니다."
+	},
+	"icon": {
+		"file": "pdf-workbench.webp"
+	},
+	"screenshot": "pdf-workbench.webp",
+	"added": "2026-12-03T01:16:46Z"
+}

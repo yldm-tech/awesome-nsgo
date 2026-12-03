@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dingfy",
+	"name": "Dingfy",
+	"author": "brunoti",
+	"kind": "go",
+	"platforms": [
+		"mac"
+	],
+	"group": "chat",
+	"url": "https://github.com/brunoti/dingfy",
+	"repo": "brunoti/dingfy",
+	"summary": {
+		"en": "macOS menu-bar app that notifies you of new messages on an ntfy topic.",
+		"zh-CN": "macOS 菜单栏应用，ntfy 主题有新消息时发出通知",
+		"zh-TW": "macOS 選單列工具，ntfy 主題有新訊息時即時通知",
+		"ja": "ntfy のトピックに届いたメッセージを通知する macOS メニューバーアプリ",
+		"ko": "ntfy 토픽의 새 메시지를 알려 주는 macOS 메뉴 막대 앱"
+	},
+	"description": {
+		"en": "Dingfy listens to an ntfy topic and shows a macOS notification for each new message; clicking the menu-bar bell opens a live panel with the latest message, connection status and a message count. The server, topic and launch at login are set in Settings. Written in Go with NSGo; releases are built for Apple silicon Macs.",
+		"zh-CN": "Dingfy 监听 ntfy 主题，每收到一条新消息就发出 macOS 通知；点击菜单栏的铃铛可打开实时面板，查看最新消息、连接状态和消息计数。服务器、主题和登录时启动可在设置中更改。用 NSGo 以 Go 编写，发布版面向 Apple 芯片的 Mac。",
+		"zh-TW": "Dingfy 監聽 ntfy 主題，每收到一則新訊息就發出 macOS 通知；點選選單列的鈴鐺可開啟即時面板，查看最新訊息、連線狀態和訊息計數。伺服器、主題和登入時啟動可在設定中變更。以 NSGo 用 Go 撰寫，發行版支援 Apple 晶片的 Mac。",
+		"ja": "ntfy のトピックを監視し、新しいメッセージが届くたびに macOS の通知を表示します。メニューバーのベルをクリックすると、最新のメッセージ、接続状態、受信数を表示するパネルが開きます。サーバー、トピック、ログイン時の起動は設定で変更できます。NSGo を使って Go で書かれ、リリース版は Apple シリコン搭載の Mac 向けです。",
+		"ko": "ntfy 토픽을 지켜보다가 새 메시지가 올 때마다 macOS 알림을 띄웁니다. 메뉴 막대의 종 아이콘을 클릭하면 최신 메시지, 연결 상태, 메시지 수를 보여 주는 실시간 패널이 열립니다. 서버, 토픽, 로그인 시 실행은 설정에서 바꿀 수 있습니다. NSGo로 Go에서 작성했으며 릴리스는 Apple 실리콘 Mac용으로 빌드됩니다."
+	},
+	"icon": {
+		"file": "dingfy.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "dingfy.webp",
+	"added": "2026-12-03T02:40:10Z"
+}

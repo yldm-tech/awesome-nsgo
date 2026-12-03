@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "aimimd",
+	"name": "AimiMD",
+	"author": "qingbird1983",
+	"kind": "go",
+	"group": "notes",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/qingbird1983/AimiMD",
+	"repo": "qingbird1983/AimiMD",
+	"summary": {
+		"en": "Local-first Markdown reader and editor for Windows with live preview",
+		"zh-CN": "本地优先的 Markdown 阅读与编辑器，可实时预览",
+		"zh-TW": "本機優先的 Markdown 閱讀與編輯器，可即時預覽",
+		"ja": "ローカル中心の Markdown リーダー兼エディター、ライブプレビュー付き",
+		"ko": "실시간 미리보기를 갖춘 로컬 우선 Markdown 리더 겸 편집기"
+	},
+	"description": {
+		"en": "A Markdown reader and editor that opens local folders as a library, with read, split and edit modes, live preview and saving that keeps each file's encoding and line endings. It translates documents into Simplified Chinese via free engines or an OpenAI-compatible LLM. Written in Go with NSGo for Windows.",
+		"zh-CN": "Markdown 阅读与编辑器，可将本地文件夹作为文库打开，提供阅读、分栏和编辑模式及实时预览，保存时保留原文件编码和换行符。可借助免费翻译引擎或兼容 OpenAI 的大模型将文档译成简体中文。用 NSGo 以 Go 编写，面向 Windows。",
+		"zh-TW": "Markdown 閱讀與編輯器，可將本機資料夾當作文件庫開啟，提供閱讀、分割和編輯模式及即時預覽，儲存時保留原檔的編碼與換行符號。可透過免費翻譯引擎或相容 OpenAI 的大型語言模型將文件譯成簡體中文。以 NSGo 用 Go 撰寫，支援 Windows。",
+		"ja": "ローカルのフォルダーをライブラリとして開ける Markdown リーダー兼エディターです。閲覧、分割、編集の3モードとライブプレビューを備え、保存時は元の文字コードと改行コードを保ちます。無料の翻訳エンジンや OpenAI 互換の LLM で文書を簡体字中国語に翻訳できます。NSGo を使って Go で書かれ、Windows 向けにビルドされます。",
+		"ko": "로컬 폴더를 라이브러리로 열 수 있는 Markdown 리더 겸 편집기입니다. 읽기, 분할, 편집 모드와 실시간 미리보기를 제공하며, 저장할 때 원본 파일의 인코딩과 줄바꿈을 유지합니다. 무료 번역 엔진이나 OpenAI 호환 LLM으로 문서를 중국어 간체로 번역할 수 있습니다. NSGo로 Go에서 작성했으며 Windows용으로 빌드됩니다."
+	},
+	"icon": {
+		"file": "aimimd.webp"
+	},
+	"screenshot": "aimimd.webp",
+	"added": "2026-12-03T02:40:10Z"
+}

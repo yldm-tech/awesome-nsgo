@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "sandial",
+	"name": "Sandial",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "game",
+	"platforms": [
+		"win",
+		"linux",
+		"android",
+		"web"
+	],
+	"url": "https://github.com/nsgo-dev/game-sandial",
+	"repo": "nsgo-dev/game-sandial",
+	"summary": {
+		"en": "Side-scrolling action roguelike with six weapons and 60 relics",
+		"zh-CN": "横版动作 Roguelike，六种武器与 60 件遗物",
+		"zh-TW": "橫向動作 Roguelike，六種武器與 60 件遺物",
+		"ja": "横スクロールのアクションローグライク、武器6種と遺物60個",
+		"ko": "횡스크롤 액션 로그라이크, 무기 6종과 유물 60개"
+	},
+	"description": {
+		"en": "A side-scrolling action roguelike with six weapons, each with its own skill, 60 relics with set bonuses and five zones that each end in a boss; a run takes 35 to 40 minutes. It plays with keyboard, controller or touch, in Chinese or English. Written in Go with NSGo for desktop, phone and the web.",
+		"zh-CN": "横版动作 Roguelike，有六种各带专属技能的武器、60 件可触发套装加成的遗物和五个以首领战收尾的区域，一局约 35 至 40 分钟。支持键盘、手柄和触屏，提供中文和英文。用 NSGo 以 Go 编写，面向桌面、手机和网页。",
+		"zh-TW": "橫向動作 Roguelike，有六種各具專屬技能的武器、60 件可觸發套裝加成的遺物，以及五個以頭目戰作結的區域，一局約 35 至 40 分鐘。支援鍵盤、手把與觸控，提供中文和英文。以 NSGo 用 Go 撰寫，支援桌面、手機與網頁。",
+		"ja": "横スクロールのアクションローグライクです。固有スキルを持つ武器6種、セットボーナスのある遺物60個、ボス戦で終わる5つのエリアがあり、1回は35〜40分です。キーボード、コントローラー、タッチ操作に対応し、中国語と英語で遊べます。NSGo を使って Go で書かれ、デスクトップ、スマートフォン、Web 向けです。",
+		"ko": "횡스크롤 액션 로그라이크입니다. 고유 스킬이 있는 무기 6종, 세트 보너스가 있는 유물 60개, 보스전으로 끝나는 지역 5곳이 있으며 한 판은 35~40분입니다. 키보드, 컨트롤러, 터치를 지원하고 중국어와 영어로 즐길 수 있습니다. NSGo로 Go에서 작성했으며 데스크톱, 휴대폰, 웹용입니다."
+	},
+	"icon": {
+		"file": "sandial.webp"
+	},
+	"screenshot": "sandial.webp",
+	"added": "2026-12-04T02:30:54Z"
+}

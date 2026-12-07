@@ -13,8 +13,8 @@
 		"web"
 	],
 	"group": "agents",
-	"url": "https://github.com/ayuayue/PiDeck-V2",
-	"repo": "ayuayue/PiDeck-V2",
+	"url": "https://github.com/ayuayue/pinica",
+	"repo": "ayuayue/pinica",
 	"summary": {
 		"en": "Desktop workbench for the pi coding agent and ACP CLIs, with phone and web clients.",
 		"zh-CN": "pi 与 ACP 编程智能体的桌面工作台，附手机和网页客户端",

@@ -1,7 +1,7 @@
 {
 	"$schema": "../schema/app.schema.json",
 	"slug": "woodwind-music",
-	"name": "Wood & Wind Music",
+	"name": "木听风音乐 · Wood & Wind Music",
 	"author": "henry-wm",
 	"kind": "go",
 	"group": "media",
@@ -13,18 +13,18 @@
 	"url": "https://github.com/henry-wm/woodwind-music",
 	"repo": "henry-wm/woodwind-music",
 	"summary": {
-		"en": "A native local music player with word-by-word lyrics and cover-colored backgrounds, ported from MyGo Music to NSGo.",
-		"zh-CN": "原生本地音乐播放器，逐字高亮歌词，背景随封面取色，由 MyGo Music 移植到 NSGo。",
-		"zh-TW": "原生本機音樂播放器，逐字高亮歌詞，背景隨封面取色，由 MyGo Music 移植到 NSGo。",
-		"ja": "単語ごとに光る歌詞とジャケット色の背景を備えたローカル音楽プレーヤー。MyGo Music を NSGo に移植。",
-		"ko": "단어별로 강조되는 가사와 커버 색 배경을 갖춘 로컬 음악 플레이어. MyGo Music을 NSGo로 옮겼습니다."
+		"en": "Plays local music and plugin music sources with synced lyrics and playlists, on desktop and Android.",
+		"zh-CN": "播放本地音乐与插件音乐源，支持同步歌词和歌单，适用于桌面和安卓。",
+		"zh-TW": "播放本機音樂與外掛音樂來源，支援同步歌詞和播放清單，適用於桌面與 Android。",
+		"ja": "ローカル音楽とプラグインの音楽ソースを再生。同期歌詞とプレイリスト対応、デスクトップと Android 向け。",
+		"ko": "로컬 음악과 플러그인 음악 소스 재생, 동기화 가사와 재생목록 지원. 데스크톱과 Android용."
 	},
 	"description": {
-		"en": "Plays a local library of MP3, FLAC, Ogg, WAV, M4A and AAC files with their tags, covers and .lrc lyrics: albums, artists, playlists and favorites, a queue with shuffle, repeat, loudness normalization and session restore, and a Now Playing view with word-by-word lyrics on a background colored from the cover. It also loads MyGo Music's JS/TS source plugins. Ported from MyGo Music to NSGo and written in Go for macOS, Windows and Android, with system media controls on each, in English and Simplified Chinese.",
-		"zh-CN": "播放本地曲库中的 MP3、FLAC、Ogg、WAV、M4A 和 AAC 文件，读取标签、封面与 .lrc 歌词：专辑、歌手、歌单与喜欢的音乐，支持随机、循环、响度归一化和会话恢复的播放队列，以及逐字高亮歌词、背景随封面取色的正在播放页。还能加载 MyGo Music 的 JS/TS 音乐源插件。由 MyGo Music 移植到 NSGo，用 Go 编写，运行于 macOS、Windows 和 Android，各平台都接入系统媒体控制，界面支持英文和简体中文。",
-		"zh-TW": "播放本機曲庫中的 MP3、FLAC、Ogg、WAV、M4A 和 AAC 檔案，讀取標籤、封面與 .lrc 歌詞：專輯、歌手、歌單與喜歡的音樂，支援隨機、循環、響度正規化和工作階段恢復的播放佇列，以及逐字高亮歌詞、背景隨封面取色的正在播放頁。還能載入 MyGo Music 的 JS/TS 音樂來源外掛。由 MyGo Music 移植到 NSGo，以 Go 撰寫，執行於 macOS、Windows 和 Android，各平台都接上系統媒體控制，介面支援英文與簡體中文。",
-		"ja": "MP3、FLAC、Ogg、WAV、M4A、AAC のローカルライブラリを、タグ、ジャケット、.lrc 歌詞とともに再生します。アルバム、アーティスト、プレイリスト、お気に入りを備え、シャッフル、リピート、ラウドネス正規化、セッション復元に対応したキューと、ジャケットから色を取った背景に単語ごとに光る歌詞を表示する再生画面があります。MyGo Music の JS/TS 音源プラグインも読み込めます。MyGo Music を NSGo に移植して Go で書かれ、macOS、Windows、Android で動き、それぞれのシステムのメディアコントロールに対応します。UI は英語と簡体字中国語です。",
-		"ko": "MP3, FLAC, Ogg, WAV, M4A, AAC로 된 로컬 음악 라이브러리를 태그, 커버, .lrc 가사와 함께 재생합니다. 앨범, 아티스트, 재생목록, 좋아요 목록을 갖추고, 셔플과 반복, 음량 평준화, 세션 복원을 지원하는 재생 대기열과, 커버에서 색을 가져온 배경 위에 단어 단위로 강조되는 가사를 보여 주는 재생 화면이 있습니다. MyGo Music의 JS/TS 음원 플러그인도 불러옵니다. MyGo Music을 NSGo로 옮겨 Go로 작성했으며 macOS, Windows, Android에서 실행되고 각 플랫폼의 시스템 미디어 컨트롤을 지원하며, 인터페이스는 영어와 중국어 간체입니다."
+		"en": "A music player ported from MyGo Music, written in Go with NSGo. It plays local music folders and can reach other music sources through MyGo Music-compatible JS/TS plugins, with synced lyrics highlighted word by word, playlists, favorites and the queue restored after a restart. On macOS and Windows it uses a desktop layout with a sidebar and player bar, with Windows support still experimental; on Android it has its own phone interface and keeps playing in the background or with the screen off.",
+		"zh-CN": "由 MyGo Music 移植而来的音乐播放器，用 NSGo 以 Go 编写。可播放本地音乐文件夹，也能通过兼容 MyGo Music 的 JS/TS 插件接入其他音乐源，支持逐字高亮的同步歌词、歌单、收藏，重启后恢复播放队列。macOS 与 Windows 使用带侧栏和播放条的桌面界面，其中 Windows 为实验性支持；Android 提供独立的手机界面，支持后台和熄屏播放。",
+		"zh-TW": "由 MyGo Music 移植而來的音樂播放器，以 NSGo 用 Go 撰寫。可播放本機音樂資料夾，也能透過相容 MyGo Music 的 JS/TS 外掛接入其他音樂來源，支援逐字標示的同步歌詞、播放清單、收藏，重新啟動後還原播放佇列。macOS 與 Windows 使用帶側欄和播放列的桌面介面，其中 Windows 為實驗性支援；Android 提供獨立的手機介面，支援背景與關閉螢幕播放。",
+		"ja": "MyGo Music から移植した音楽プレーヤーで、NSGo を使って Go で書かれています。ローカルの音楽フォルダーを再生でき、MyGo Music 互換の JS/TS プラグインでほかの音楽ソースにもつながります。一文字ずつハイライトされる同期歌詞、プレイリスト、お気に入り、再起動後のキュー復元に対応。macOS と Windows ではサイドバーと再生バーのあるデスクトップ画面を使い、Windows は試験的なサポートです。Android には専用のスマホ画面があり、バックグラウンドや画面オフでも再生を続けます。",
+		"ko": "MyGo Music에서 옮겨 온 음악 플레이어로, NSGo로 Go에서 작성했습니다. 로컬 음악 폴더를 재생하고, MyGo Music 호환 JS/TS 플러그인으로 다른 음악 소스에도 연결합니다. 글자 단위로 강조되는 동기화 가사, 재생목록, 즐겨찾기, 재시작 후 대기열 복원을 지원합니다. macOS와 Windows에서는 사이드바와 재생 바가 있는 데스크톱 화면을 쓰며 Windows는 실험적 지원입니다. Android에는 별도의 휴대폰 화면이 있고 백그라운드나 화면이 꺼진 상태에서도 계속 재생합니다."
 	},
 	"icon": {
 		"file": "woodwind-music.webp"

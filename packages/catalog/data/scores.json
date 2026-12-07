@@ -64,7 +64,6 @@
 		"app:umapp": { "activeWeeks": 4, "license": "MIT", "likes": 1, "osi": true, "releaseDays": 3, "released": "2026-11-28", "repo": "oneo-me/nsgo-umapp", "stars": 1, "weeks": 5 },
 		"app:vibe-time": { "activeWeeks": 2, "license": "MIT", "likes": 1, "osi": true, "releaseDays": 1, "released": "2026-12-01", "repo": "limengwei/VibeTime", "stars": 8, "weeks": 12 },
 		"app:woodwind-music": { "activeWeeks": 4, "license": "AGPL-3.0", "likes": 1, "osi": true, "releaseDays": 4, "released": "2026-12-06", "repo": "henry-wm/woodwind-music", "stars": 5, "weeks": 4 },
-		"app:woodwind-music-henry-wm": { "activeWeeks": 4, "license": "AGPL-3.0", "likes": 1, "osi": true, "releaseDays": 4, "released": "2026-12-06", "repo": "henry-wm/woodwind-music", "stars": 5, "weeks": 4 },
 		"app:yoho-music": { "activeWeeks": 1, "license": "AGPL-3.0", "likes": 0, "osi": true, "releaseDays": 0, "repo": "Yohoia/yoho-music", "stars": 0, "weeks": 2 },
 		"plugin:nsgo-media": { "activeWeeks": 3, "license": "MIT", "likes": 0, "osi": true, "releaseDays": 5, "released": "2026-12-02", "repo": "oneo-me/nsgo-media", "stars": 4, "weeks": 3 },
 		"template:nsgo-init": { "activeWeeks": 7, "license": "Apache-2.0", "likes": 1, "osi": true, "releaseDays": 11, "released": "2026-12-07", "repo": "nsgo-dev/nsgo", "stars": 973, "weeks": 7 },

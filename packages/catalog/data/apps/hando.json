@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "hando",
 	"name": "Hando",
-	"author": "oneo-me",
+	"author": "nsgo-dev",
 	"kind": "go",
 	"group": "dev",
 	"platforms": [
@@ -12,8 +12,8 @@
 		"ios",
 		"android"
 	],
-	"url": "https://oneo-me.github.io/nsgo-hando/",
-	"repo": "oneo-me/nsgo-hando",
+	"url": "https://nsgo-dev.github.io/nsgo-hando/",
+	"repo": "nsgo-dev/nsgo-hando",
 	"summary": {
 		"en": "Sends files, folders and messages to nearby devices over the LocalSend protocol, with no server or account.",
 		"zh-CN": "通过 LocalSend 协议向附近设备发送文件、文件夹和消息，无需服务器或账号。",

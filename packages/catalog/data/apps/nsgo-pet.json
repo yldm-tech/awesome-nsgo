@@ -11,7 +11,7 @@
 		"linux"
 	],
 	"url": "https://pet.nsgo.dev/",
-	"repo": "nsgo-dev/nsgo-pet",
+	"repo": "nsgo-dev/pet-app",
 	"summary": {
 		"en": "Animated desktop pet that floats above your windows, with eleven pets to pick from",
 		"zh-CN": "浮在窗口上方的动画桌面宠物，有十一只宠物可选",

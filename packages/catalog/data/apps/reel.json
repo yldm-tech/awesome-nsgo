@@ -20,11 +20,11 @@
 		"ko": "메뉴 막대 화면 녹화 앱. 다듬기, 클릭 확대, MP4·GIF 저장"
 	},
 	"description": {
-		"en": "A lightweight screen recorder in the menu bar: record a dragged region, a window or a whole display, trim the start and end, and save as MP4 or GIF, with zooms added where you clicked. Written in Go with NSGo; it needs macOS 15 on Apple silicon, and the Windows and Linux builds are still being ported.",
-		"zh-CN": "一款常驻菜单栏的轻量录屏工具：可录制框选区域、单个窗口或整个屏幕，剪掉首尾后存为 MP4 或 GIF，录制时的点击处会自动放大。用 NSGo 以 Go 编写，需要 Apple 芯片的 macOS 15 或更高版本，Windows 和 Linux 版仍在移植中。",
-		"zh-TW": "一款常駐選單列的輕量螢幕錄影工具：可錄製框選範圍、單一視窗或整個螢幕，剪掉頭尾後存成 MP4 或 GIF，錄製時點擊的位置會自動放大。以 NSGo 用 Go 撰寫，需要 Apple 晶片的 macOS 15 以上版本，Windows 和 Linux 版仍在移植中。",
-		"ja": "メニューバーに常駐する軽量な画面録画アプリです。ドラッグで選んだ範囲、ウィンドウ、画面全体を録画し、前後をトリムして MP4 か GIF で保存できます。録画中にクリックした場所は自動でズームされます。NSGo を使って Go で書かれ、Apple シリコン搭載の macOS 15 以降が必要です。Windows 版と Linux 版は移植中です。",
-		"ko": "메뉴 막대에 머무는 가벼운 화면 녹화 앱입니다. 드래그한 영역, 창 하나, 전체 화면을 녹화하고 앞뒤를 잘라 MP4나 GIF로 저장하며, 녹화 중 클릭한 곳은 자동으로 확대됩니다. NSGo로 Go에서 작성했으며 Apple 실리콘의 macOS 15 이상이 필요하고, Windows와 Linux 버전은 아직 이식 중입니다."
+		"en": "A lightweight screen recorder in the menu bar: record a dragged region, a window or a whole display, trim the start and end, and save as MP4 or GIF, with zooms added where you clicked. Written in Go with NSGo, with builds for macOS 15 on Apple silicon, Windows and Linux.",
+		"zh-CN": "一款常驻菜单栏的轻量录屏工具：可录制框选区域、单个窗口或整个屏幕，剪掉首尾后存为 MP4 或 GIF，录制时的点击处会自动放大。用 NSGo 以 Go 编写，支持 Apple 芯片的 macOS 15 及以上版本、Windows 和 Linux。",
+		"zh-TW": "一款常駐選單列的輕量螢幕錄影工具：可錄製框選範圍、單一視窗或整個螢幕，剪掉頭尾後存成 MP4 或 GIF，錄製時點擊的位置會自動放大。以 NSGo 用 Go 撰寫，支援 Apple 晶片的 macOS 15 以上版本、Windows 和 Linux。",
+		"ja": "メニューバーに常駐する軽量な画面録画アプリです。ドラッグで選んだ範囲、ウィンドウ、画面全体を録画し、前後をトリムして MP4 か GIF で保存できます。録画中にクリックした場所は自動でズームされます。NSGo を使って Go で書かれ、Apple シリコン搭載の macOS 15 以降、Windows、Linux 向けビルドがあります。",
+		"ko": "메뉴 막대에 머무는 가벼운 화면 녹화 앱입니다. 드래그한 영역, 창 하나, 전체 화면을 녹화하고 앞뒤를 잘라 MP4나 GIF로 저장하며, 녹화 중 클릭한 곳은 자동으로 확대됩니다. NSGo로 Go에서 작성했으며 Apple 실리콘의 macOS 15 이상, Windows, Linux용 빌드를 제공합니다."
 	},
 	"icon": {
 		"file": "reel.webp"

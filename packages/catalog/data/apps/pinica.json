@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pinica",
+	"name": "Pinica",
+	"author": "ayuayue",
+	"kind": "go",
+	"group": "agents",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/ayuayue/pinica",
+	"repo": "ayuayue/pinica",
+	"summary": {
+		"en": "Desktop workspace for pi, ACP and Codex coding agent sessions",
+		"zh-CN": "编程 Agent 桌面工作台：pi、ACP、Codex",
+		"zh-TW": "程式 Agent 桌面工作台：pi、ACP、Codex",
+		"ja": "pi、ACP、Codex 対応のコーディングエージェント用デスクトップ環境",
+		"ko": "pi, ACP, Codex 코딩 에이전트용 데스크톱 작업 공간"
+	},
+	"description": {
+		"en": "A desktop workspace for coding agents that use pi RPC, ACP or the native Codex App Server, with sessions, a file tree, Git diffs and commits, a terminal and fixed implement-and-review workflows. Phones and browsers can connect to the running desktop. Written in Go with NSGo for Windows, macOS and Linux.",
+		"zh-CN": "编程 Agent 桌面工作区，经 pi RPC、ACP 或原生 Codex 接入，含会话、文件树、Git、终端与实现评审工作流。手机和浏览器可远程连接桌面端。用 NSGo 以 Go 编写，面向 Windows、macOS 和 Linux。",
+		"zh-TW": "程式 Agent 桌面工作區，透過 pi RPC、ACP 或原生 Codex 接入，含工作階段、檔案樹、Git、終端機與實作審查流程。手機和瀏覽器可遠端連線桌面端。以 NSGo 用 Go 撰寫，支援 Windows、macOS 和 Linux。",
+		"ja": "pi RPC、ACP、Codex で接続するコーディングエージェント用のデスクトップ作業環境で、セッション、ファイルツリー、Git、ターミナル、実装とレビューの定型ワークフローを備えます。スマートフォンやブラウザからも接続できます。NSGo を使って Go で書かれ、Windows、macOS、Linux 向けです。",
+		"ko": "pi RPC, ACP, Codex로 연결하는 코딩 에이전트용 데스크톱 작업 공간으로, 세션, 파일 트리, Git, 터미널, 구현과 리뷰의 고정 워크플로를 제공합니다. 휴대폰과 브라우저에서 실행 중인 데스크톱에 연결할 수 있습니다. NSGo로 Go에서 작성했으며 Windows, macOS, Linux용입니다."
+	},
+	"icon": {
+		"file": "pinica.webp"
+	},
+	"screenshot": "pinica.webp",
+	"added": "2026-12-07T02:30:24Z"
+}

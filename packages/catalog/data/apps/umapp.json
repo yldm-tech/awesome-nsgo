@@ -2,15 +2,15 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "umapp",
 	"name": "Umapp",
-	"author": "oneo-me",
+	"author": "nsgo-dev",
 	"kind": "go",
 	"group": "dev",
 	"platforms": [
 		"mac",
 		"ios"
 	],
-	"url": "https://oneo-me.github.io/nsgo-umapp/",
-	"repo": "oneo-me/nsgo-umapp",
+	"url": "https://nsgo-dev.github.io/nsgo-umapp/",
+	"repo": "nsgo-dev/nsgo-umapp",
 	"summary": {
 		"en": "Website visitors, views and top pages from Umami in the macOS menu bar and on iPhone.",
 		"zh-CN": "在 macOS 菜单栏和 iPhone 上查看 Umami 网站访客与浏览量。",

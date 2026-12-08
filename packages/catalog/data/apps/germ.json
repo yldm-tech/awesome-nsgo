@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "germ",
+	"name": "Germ",
+	"author": "mengzhuo",
+	"kind": "go",
+	"platforms": [
+		"win"
+	],
+	"group": "dev",
+	"url": "https://github.com/mengzhuo/germ",
+	"repo": "mengzhuo/germ",
+	"summary": {
+		"en": "Windows terminal that replaces Git Bash's MinTTY, with tabs",
+		"zh-CN": "替代 MinTTY 的 Git Bash 终端",
+		"zh-TW": "取代 MinTTY 的 Git Bash 終端機",
+		"ja": "Git Bash の MinTTY に代わる Windows 用ターミナル",
+		"ko": "Git Bash의 MinTTY를 대체하는 터미널"
+	},
+	"description": {
+		"en": "A Windows terminal emulator that replaces Git Bash's MinTTY, running your real bash through ConPTY in a native window with tabs and Ghostty's 617 themes. An embedded MCP server lets AI or automation clients drive its sessions. Written in Go with NSGo, with no cgo, for Windows.",
+		"zh-CN": "替代 Git Bash 中 MinTTY 的终端，经 ConPTY 运行 bash，支持标签页和 Ghostty 主题。内置 MCP 服务器，供 AI 或自动化客户端操控会话。用 NSGo 以 Go 编写，面向 Windows。",
+		"zh-TW": "取代 Git Bash 中 MinTTY 的終端機，透過 ConPTY 執行 bash，支援分頁與 Ghostty 主題。內建 MCP 伺服器，供 AI 或自動化用戶端操控工作階段。以 NSGo 用 Go 撰寫，支援 Windows。",
+		"ja": "Git Bash の MinTTY に代わる Windows 用ターミナルです。ConPTY 経由で bash を動かし、タブと Ghostty のテーマに対応します。内蔵 MCP サーバーで AI や自動化クライアントからセッションを操作できます。NSGo を使って Go で書かれています。",
+		"ko": "Git Bash의 MinTTY를 대체하는 Windows용 터미널 에뮬레이터로, ConPTY로 실제 bash를 실행하고 네이티브 창에서 탭과 Ghostty 테마 617종을 지원합니다. 내장 MCP 서버로 AI나 자동화 클라이언트가 세션을 조작할 수 있습니다. NSGo로 cgo 없이 Go에서 작성했으며 Windows용입니다."
+	},
+	"icon": {
+		"file": "germ.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "germ.webp",
+	"added": "2026-12-08T02:29:19Z"
+}

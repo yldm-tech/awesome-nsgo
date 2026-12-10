@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "nsgo-rich",
+	"name": "NSGo Rich",
+	"mark": "NS",
+	"official": false,
+	"surface": "both",
+	"import": "github.com/nsgo-dev/nsgo-rich",
+	"tags": [
+		"math",
+		"mermaid",
+		"diagrams",
+		"markdown"
+	],
+	"docs": "https://pkg.go.dev/github.com/nsgo-dev/nsgo-diagram",
+	"summary": {
+		"en": "Draws TeX and Typst math formulas and Mermaid diagrams natively in NSGo apps, inside a text view or as standalone views.",
+		"zh-CN": "在 NSGo 应用中原生绘制 TeX 和 Typst 数学公式以及 Mermaid 图表，可放在文本视图里，也可作为独立视图使用。",
+		"zh-TW": "在 NSGo 應用程式中原生繪製 TeX 與 Typst 數學公式以及 Mermaid 圖表，可放在文字檢視裡，也可作為獨立檢視使用。",
+		"ja": "NSGo アプリで TeX と Typst の数式、Mermaid の図をネイティブに描きます。テキストビューの中にも、単独のビューとしても置けます。",
+		"ko": "NSGo 앱에서 TeX·Typst 수식과 Mermaid 다이어그램을 네이티브로 그립니다. 텍스트 뷰 안에 넣거나 독립된 뷰로 쓸 수 있습니다."
+	},
+	"added": "2026-12-10T02:36:12Z"
+}

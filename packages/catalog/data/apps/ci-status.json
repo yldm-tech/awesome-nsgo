@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ci-status",
+	"name": "ci-status",
+	"author": "nsgo-dev",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"web"
+	],
+	"url": "https://ci.nsgo.dev/",
+	"repo": "nsgo-dev/ci-status",
+	"summary": {
+		"en": "GitHub Actions runs shown as an isometric construction game",
+		"zh-CN": "以等距建造游戏呈现 GitHub Actions",
+		"zh-TW": "以等角建造遊戲呈現 GitHub Actions",
+		"ja": "GitHub Actions の実行をアイソメトリック建設ゲームで表示",
+		"ko": "GitHub Actions 실행을 등각 건설 게임으로 표시"
+	},
+	"description": {
+		"en": "Shows an organization's GitHub Actions runs as an isometric construction game in the browser: a building per repository, workers for running jobs, fire for failures and a BUG boss when a default branch stays red. The web frontend is written in Go with NSGo; a Go server polls GitHub into PostgreSQL.",
+		"zh-CN": "把组织的 GitHub Actions 运行呈现为等距建造游戏：每个仓库一栋楼，默认分支持续失败时出现 BUG 首领。网页前端用 NSGo 以 Go 编写，另由 Go 服务器从 GitHub 拉取存入 PostgreSQL。",
+		"zh-TW": "把組織的 GitHub Actions 執行呈現為等角建造遊戲：每個儲存庫一棟樓，預設分支持續失敗時出現 BUG 頭目。網頁前端以 NSGo 用 Go 撰寫，另由 Go 伺服器從 GitHub 拉取存入 PostgreSQL。",
+		"ja": "組織の GitHub Actions の実行を、アイソメトリックな建設ゲームとして表示します。リポジトリごとに建物が建ち、既定ブランチが失敗し続けると BUG ボスが現れます。Web フロントエンドは NSGo を使って Go で書かれ、データは別の Go サーバーが GitHub から PostgreSQL に集めます。",
+		"ko": "조직의 GitHub Actions 실행을 아이소메트릭 건설 게임으로 보여 줍니다. 저장소마다 건물이 서고, 기본 브랜치가 계속 실패하면 BUG 보스가 나타납니다. 웹 프런트엔드는 NSGo로 Go에서 작성했고, 별도의 Go 서버가 GitHub에서 가져와 PostgreSQL에 저장합니다."
+	},
+	"icon": {
+		"file": "ci-status.webp"
+	},
+	"screenshot": "ci-status.webp",
+	"added": "2026-12-10T02:36:12Z"
+}

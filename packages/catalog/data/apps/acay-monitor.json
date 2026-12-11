@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "acay-monitor",
+	"name": "Acay Monitor",
+	"author": "mcxen",
+	"kind": "go",
+	"group": "devices",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/mcxen/acay-monitor",
+	"repo": "mcxen/acay-monitor",
+	"summary": {
+		"en": "Windows tray app for monitor brightness, contrast and input",
+		"zh-CN": "Windows 托盘显示器控制：亮度、对比度、输入源",
+		"zh-TW": "Windows 系統匣螢幕控制：亮度、對比、輸入來源",
+		"ja": "モニターの明るさやコントラスト、入力を調整する Windows 常駐ツール",
+		"ko": "모니터 밝기·대비·입력을 조절하는 Windows 트레이 앱"
+	},
+	"description": {
+		"en": "A Windows tray app like Twinkle Tray: it sets brightness over DDC/CI on external monitors and through WMI on laptop panels, plus contrast, input source and resolution. A global hotkey adjusts the display under the pointer. Written in Go with NSGo, for Windows 10 and 11 only.",
+		"zh-CN": "类似 Twinkle Tray 的 Windows 托盘工具，外接屏经 DDC/CI、笔记本内置屏经 WMI 调节亮度，还可调对比度、输入源和分辨率。全局快捷键可调节鼠标所在的屏幕。用 NSGo 以 Go 编写，仅支持 Windows 10/11。",
+		"zh-TW": "類似 Twinkle Tray 的 Windows 系統匣工具，外接螢幕透過 DDC/CI、筆電內建螢幕透過 WMI 調整亮度，也能調整對比、輸入來源與解析度。全域快速鍵可調整滑鼠所在的螢幕。以 NSGo 用 Go 撰寫，僅支援 Windows 10/11。",
+		"ja": "Twinkle Tray のような Windows 用トレイ常駐アプリで、外部モニターは DDC/CI、ノート PC の内蔵画面は WMI で明るさを調整し、コントラスト、入力ソース、解像度も切り替えられます。ホットキーでマウスのある画面を調整できます。NSGo を使って Go で書かれ、Windows 10/11 専用です。",
+		"ko": "Twinkle Tray와 같은 Windows 트레이 앱으로, 외부 모니터는 DDC/CI, 노트북 내장 화면은 WMI로 밝기를 조절하고 대비, 입력 소스, 해상도도 바꿀 수 있습니다. 전역 단축키로 마우스가 있는 화면을 조절합니다. NSGo로 Go에서 작성했으며 Windows 10/11 전용입니다."
+	},
+	"icon": {
+		"file": "acay-monitor.webp"
+	},
+	"screenshot": "acay-monitor.webp",
+	"added": "2026-12-11T02:34:50Z"
+}

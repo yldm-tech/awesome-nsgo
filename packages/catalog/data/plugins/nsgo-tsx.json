@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "nsgo-tsx",
+	"name": "NSGo TSX",
+	"mark": "NS",
+	"official": false,
+	"surface": "tsx",
+	"import": "github.com/nsgo-dev/nsgo-tsx",
+	"tags": [
+		"tsx",
+		"compiler",
+		"sandbox",
+		"ota"
+	],
+	"docs": "https://nsgo.dev/tsx/",
+	"summary": {
+		"en": "Lets you write NSGo apps in TSX with Tailwind classes, compiled ahead of time without Node. It also adds signed, sandboxed TSX packages and over-the-air updates.",
+		"zh-CN": "用 TSX 和 Tailwind 类名编写 NSGo 应用，无需 Node，提前编译。还支持签名并在沙箱中运行的 TSX 包，以及 OTA 更新。",
+		"zh-TW": "以 TSX 和 Tailwind 類別撰寫 NSGo 應用程式，不需 Node，預先編譯。另支援經簽章並在沙箱中執行的 TSX 套件，以及 OTA 更新。",
+		"ja": "Tailwind のクラスを使って NSGo アプリを TSX で書けます。Node を使わず事前にコンパイルします。署名付きでサンドボックス内で動く TSX パッケージと、OTA アップデートにも対応します。",
+		"ko": "Tailwind 클래스를 써서 NSGo 앱을 TSX로 작성할 수 있으며, Node 없이 미리 컴파일합니다. 서명되고 샌드박스에서 실행되는 TSX 패키지와 OTA 업데이트도 지원합니다."
+	},
+	"added": "2026-12-12T02:32:48Z"
+}

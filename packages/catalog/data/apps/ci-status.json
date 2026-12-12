@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ci-status",
+	"name": "ci-status",
+	"author": "yldm-tech",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"web"
+	],
+	"url": "https://github.com/yldm-tech/ci-status",
+	"repo": "yldm-tech/ci-status",
+	"summary": {
+		"en": "GitHub Actions dashboard drawn as a construction-site game",
+		"zh-CN": "GitHub Actions 实时工地游戏看板",
+		"zh-TW": "GitHub Actions 即時工地遊戲看板",
+		"ja": "GitHub Actions を工事現場ゲームで見せるダッシュボード",
+		"ko": "GitHub Actions를 공사장 게임으로 그린 대시보드"
+	},
+	"description": {
+		"en": "Draws a GitHub organization's Actions runs as a construction site: a building per repository, workers for running jobs, fire for failures and a BUG boss while a default branch stays red. The web frontend is written in Go with NSGo; the server that polls GitHub into PostgreSQL is separate Go code.",
+		"zh-CN": "把 GitHub 组织的 Actions 运行画成工地：每个仓库一栋楼，运行中有工人，失败着火，还有 BUG Boss。网页前端用 NSGo 以 Go 编写，轮询 GitHub 写入 PostgreSQL 的服务端另以 Go 实现。",
+		"zh-TW": "把 GitHub 組織的 Actions 執行畫成工地：每個儲存庫一棟樓，執行中有工人，失敗著火，還有 BUG Boss。網頁前端以 NSGo 用 Go 撰寫，輪詢 GitHub 寫入 PostgreSQL 的伺服器另以 Go 實作。",
+		"ja": "GitHub 組織の Actions の実行を工事現場として描きます。リポジトリごとに建物が建ち、実行中は作業員、失敗は火事で表され、BUG ボスも現れます。Web フロントエンドは NSGo を使って Go で書かれ、GitHub のデータを PostgreSQL に取り込むサーバーは別の Go プログラムです。",
+		"ko": "GitHub 조직의 Actions 실행을 공사장으로 그립니다. 저장소마다 건물이 서고, 실행 중이면 작업자, 실패하면 불로 표시되며 BUG 보스도 나타납니다. 웹 프런트엔드는 NSGo로 Go에서 작성했고, GitHub를 폴링해 PostgreSQL에 저장하는 서버는 별도의 Go 프로그램입니다."
+	},
+	"icon": {
+		"file": "ci-status.webp"
+	},
+	"screenshot": "ci-status.webp",
+	"added": "2026-12-12T02:32:48Z"
+}

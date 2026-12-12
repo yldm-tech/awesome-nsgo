@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "kiln",
+	"name": "Kiln",
+	"mark": "Ki",
+	"official": false,
+	"surface": "go",
+	"import": "github.com/nsgo-dev/kiln-app/apps/kiln",
+	"tags": [
+		"3d",
+		"rendering",
+		"component",
+		"modelview"
+	],
+	"docs": "https://github.com/nsgo-dev/headless-kiln",
+	"summary": {
+		"en": "Headless 3D modeling, rendering and animation for agents, built on NSGo Game: renders scenes to frames, GIFs or MP4s with no window and reports problems by file and line. Its pkg/modelview component embeds interactive, transparent 3D models in NSGo apps.",
+		"zh-CN": "基于 NSGo Game、面向智能体的无界面 3D 建模、渲染与动画工具：无需窗口即可将场景渲染为帧、GIF 或 MP4，并按文件和行号报告问题。其 pkg/modelview 组件可在 NSGo 应用中嵌入可交互的透明 3D 模型。",
+		"zh-TW": "以 NSGo Game 為基礎、供 AI 代理使用的無介面 3D 建模、算圖與動畫工具：不需視窗即可將場景算成影格、GIF 或 MP4，並依檔案與行號回報問題。其 pkg/modelview 元件可在 NSGo 應用程式中嵌入可互動的透明 3D 模型。",
+		"ja": "NSGo Game をもとにした、エージェント向けのヘッドレスな 3D モデリング・レンダリング・アニメーションツールです。ウィンドウなしでシーンをフレーム、GIF、MP4 に描き出し、問題をファイルと行で報告します。pkg/modelview コンポーネントで、操作できる透過の 3D モデルを NSGo アプリに埋め込めます。",
+		"ko": "NSGo Game 기반의 에이전트용 헤드리스 3D 모델링·렌더링·애니메이션 도구입니다. 창 없이 장면을 프레임, GIF, MP4로 렌더링하고 문제를 파일과 줄 단위로 알려 줍니다. pkg/modelview 컴포넌트로 조작 가능한 투명 3D 모델을 NSGo 앱에 넣을 수 있습니다."
+	},
+	"added": "2026-12-11T02:34:50Z"
+}
